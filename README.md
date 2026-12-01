@@ -1,8 +1,8 @@
 # Seawater oxygen recovery: companion code
 
 Model code for the manuscript *Specific energy of dissolved oxygen recovery from
-seawater: inert gas rejection and the limits of membrane contactor
-intensification* by M. Basak Shuvo, B. Basak, A. Habib and Md. A. Ali.
+seawater: inert gas rejection and hydraulic limits on membrane
+contactor design* by M. Basak Shuvo, B. Basak, A. Habib and Md. A. Ali.
 
 The main notebook regenerates every figure, table and quoted number in the
 paper, then checks each against the value printed in the manuscript.
@@ -51,7 +51,7 @@ jupyter execute --inplace gill-node.ipynb
 | 2 Permeate composition | Section 3: recovered-gas composition, permeate pressure, the two nitrogen architectures, finite-purity separator |
 | 3 Membrane coupling | Section 4: transfer sensitivity from compact to skid geometry, crossover velocity, flow arrangement |
 | 4 Design point, uncertainty and robustness | Section 5: design point and plateau, break-even, uncertainty propagation, recovery sweep, fixed-module capacity, comparison with electrolysis |
-| 4.5 Ancillary efficiencies and dense bundles | Sections 3.1, 4.7 and 5.4: vacuum and separator efficiency, limit of intensification, seawater vapour pressure, comparison with Bell et al. |
+| 4.5 Ancillary efficiencies and dense bundles | Sections 3.1, 4.7 and 5.4: vacuum and separator efficiency, limit of contactor compaction, seawater vapour pressure |
 | 5 Figures | Figures 1 to 7 and the graphical abstract |
 | 6 Freshwater predictions and lumen pressure | Section 6: bench predictions, lumen-pressure check of the redesigns |
 | 7 Verification | Every number above, against the manuscript |
@@ -61,13 +61,13 @@ results by their descriptive headings.
 
 ## Regression check
 
-The last cell recomputes 112 values that appear in the manuscript and compares
+The last cell recomputes 111 values that appear in the manuscript and compares
 each with the printed figure. Tolerance is 1% or 0.05, whichever is larger.
 Values printed as whole numbers are compared after rounding, and values the text
 gives as approximate are allowed 5%. A clean run ends with:
 
 ```
-ALL 112 MANUSCRIPT CHECKS PASS
+ALL 111 MANUSCRIPT CHECKS PASS
 ```
 
 A `DIFF` line means the code and the paper have diverged and one of them needs
