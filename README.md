@@ -66,13 +66,13 @@ results by their descriptive headings.
 
 ## Regression check
 
-The last cell recomputes 111 values that appear in the manuscript and compares
+The last cell recomputes 117 values that appear in the manuscript and compares
 each with the printed figure. Tolerance is 1% or 0.05, whichever is larger.
 Values printed as whole numbers are compared after rounding, and values the text
 gives as approximate are allowed 5%. A clean run ends with:
 
 ```
-ALL 111 MANUSCRIPT CHECKS PASS
+ALL 117 MANUSCRIPT CHECKS PASS
 ```
 
 A `DIFF` line means the code and the paper have diverged and one of them needs
