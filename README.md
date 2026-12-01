@@ -51,7 +51,7 @@ jupyter execute --inplace gill-node.ipynb
 | 2 Permeate composition | Section 3: recovered-gas composition, permeate pressure, the two nitrogen architectures, finite-purity separator |
 | 3 Membrane coupling | Section 4: transfer sensitivity from compact to skid geometry, crossover velocity, flow arrangement |
 | 4 Design point, uncertainty and robustness | Section 5: design point and plateau, break-even, uncertainty propagation, recovery sweep, fixed-module capacity, comparison with electrolysis |
-| 4.5 Ancillary efficiencies and dense bundles | Sections 3.1, 4.7 and 5.4: vacuum and separator efficiency, limit of contactor compaction, seawater vapour pressure |
+| 4.5 Ancillary efficiencies and dense bundles | Sections 3.1, 4.7 and 5.4: vacuum and separator efficiency, dense-bundle extrapolation, seawater vapour pressure |
 | 5 Figures | Figures 1 to 7 and the graphical abstract |
 | 6 Freshwater predictions and lumen pressure | Section 6: bench predictions, lumen-pressure check of the redesigns |
 | 7 Verification | Every number above, against the manuscript |
