@@ -43,6 +43,11 @@ To execute headlessly:
 jupyter execute --inplace gill-node.ipynb
 ```
 
+On Windows, set `PYTHONUTF8=1` first (PowerShell: `$env:PYTHONUTF8 = "1"`).
+Without it, `jupyter execute --inplace` reads the notebook in the system code
+page and corrupts non-ASCII characters such as µ and ³ in the saved file.
+Running the notebook interactively in JupyterLab is not affected.
+
 ## Notebook sections and the manuscript
 
 | Notebook section | Manuscript |
