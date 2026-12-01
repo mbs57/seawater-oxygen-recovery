@@ -1,0 +1,3 @@
+# Notebook calculations and figures. Versions used for the archived outputs are in README.md.
+numpy>=1.24
+matplotlib>=3.7

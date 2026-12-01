@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Companion code for: Specific energy of dissolved oxygen recovery from seawater"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/mbs57/seawater-oxygen-recovery"
+authors:
+  - family-names: "Basak Shuvo"
+    given-names: "Mrinal"
+  - family-names: "Basak"
+    given-names: "Biva"
+  - family-names: "Habib"
+    given-names: "Ahsan"
+  - family-names: "Ali"
+    given-names: "Md. Arshad"
+    orcid: "https://orcid.org/0000-0002-8665-4608"

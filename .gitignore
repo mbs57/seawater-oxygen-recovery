@@ -1,0 +1,4 @@
+figs/
+addition/*.pdf
+.ipynb_checkpoints/
+__pycache__/
