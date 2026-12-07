@@ -12,7 +12,7 @@ paper, then checks each against the value printed in the manuscript.
 | Path | What it does |
 |---|---|
 | `gill-node.ipynb` | The model, all main-text figures and tables, the graphical abstract and the regression check |
-| `addition/Oxygen-lumen-simulation.ipynb` | Pressure inside a hollow fibre (manuscript Fig. 8) and the proposed bench circuit (Supplementary Fig. S1) |
+| `addition/Oxygen-lumen-simulation.ipynb` | Pressure inside a hollow fibre (manuscript Fig. 8) and the proposed bench circuit (manuscript Appendix A, Fig. A.1) |
 | `requirements.txt` | NumPy and Matplotlib, minimum versions |
 | `CITATION.cff` | How to cite this code |
 | `LICENSE` | MIT |
