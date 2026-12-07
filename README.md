@@ -2,7 +2,7 @@
 
 Model code for the manuscript *Specific energy of dissolved oxygen recovery from
 seawater: inert gas rejection and hydraulic limits on membrane
-contactor design* by M. Basak Shuvo, B. Basak, A. Habib and Md. A. Ali.
+contactor design* by M. Basak Shuvo, B. Basak, B. R. Das, A. Habib and Md. A. Ali.
 
 The main notebook regenerates every figure, table and quoted number in the
 paper, then checks each against the value printed in the manuscript.
